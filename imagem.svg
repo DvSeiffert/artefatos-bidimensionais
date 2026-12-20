@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-labelledby="t">
+  <title id="t">Composição provisória: formas planas em azul, magenta e ocre</title>
+  <rect width="1200" height="1500" fill="#F7F6F1"/>
+  <rect x="120" y="140" width="640" height="860" fill="#18244A"/>
+  <circle cx="770" cy="560" r="330" fill="#C2185B" style="mix-blend-mode:multiply"/>
+  <rect x="460" y="900" width="620" height="460" fill="#E3B23C" style="mix-blend-mode:multiply"/>
+  <path d="M120 1360 L460 1020 L460 1360 Z" fill="#18244A"/>
+  <circle cx="300" cy="1180" r="46" fill="#F7F6F1"/>
+</svg>
