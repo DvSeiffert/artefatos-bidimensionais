@@ -38,25 +38,25 @@
     ::selection { background: var(--registro); color: var(--folha); }
 
     .pagina {
-      width: min(1180px, 100%);
+      width: min(1320px, 100%);
       margin: 0 auto;
       display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.25fr);
-      gap: clamp(3rem, 8vw, 7rem);
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: clamp(3rem, 6vw, 6rem);
       align-items: start;
     }
 
     /* ---------- Imagem: prova de impressão com marcas de corte ---------- */
     .coluna-imagem {
       position: sticky;
-      top: clamp(2.5rem, 6vw, 5rem);
+      top: 2.5rem;
       padding: 40px;   /* espaço para as marcas de corte */
     }
 
     .prova {
       position: relative;
       /* a imagem nunca passa da altura da tela (proporção 4:5) */
-      width: min(100%, calc((100svh - 14rem) * 0.8 + 2 * var(--pad)));
+      width: min(100%, calc((100svh - 13rem) * 0.8 + 2 * var(--pad)));
       margin: 0 auto;
       padding: var(--pad);
       background: var(--folha);
@@ -149,7 +149,6 @@
       -webkit-hyphens: auto;
     }
     .texto p:first-child { text-indent: 0; }
-    .texto p:first-child::first-line { font-variant-caps: all-small-caps; letter-spacing: 0.04em; }
 
     /* Falas: abrem com travessão, ganham um respiro em volta de cada bloco de diálogo */
     .texto p.fala { color: var(--tinta); }
@@ -217,7 +216,7 @@
         <p>Respire fundo! Isso mesmo, lentamente inspire... e expire devagar também. Segure a minha mão, isto é uma questão de ambientação. Observe ao seu redor. Ouça os sons, sinta os cheiros, deixe aos poucos a sinestesia te abraçar também. Repare principalmente a luminosidade.</p>
         <p>Estamos aqui. Este mundo esquisitamente é real. Contra todas as chances, a vida acontece. O fino filete probabilístico das diversas variáveis se encaixou perfeitamente como chave e fechadura. Ao ponto de estarmos aqui, eu podendo te ouvir primeiro, você a escutar minhas prosas depois.</p>
         <p>Veja bem, as duas histórias que estou prestes a te contar, na verdade, são uma só. Dilaceradas no fecho narrativo, cada uma segue o seu rumo, o seu prumo, o seu caminho. Independentes, têm seus arcos próprios. Não me tire por místico precipitadamente ou coisa do tipo, cada história que se conta segue sua vida própria. Mas que as duas compartilham o mesmo objeto, você há de convir que ninguém poderá negar.</p>
-        <p>É que, na natureza, o micro e o macro estão intimamente interligados. Por instinto, tartarugas têm um sistema de geolocalização sem par. Dão voltas e voltas ao globo para sempre voltarem à mesma praia para desovar, conexão com a Terra. Ursos têm um ciclo circanual preciso: seus organismos os convocam aos momentos de engorda no verão e de hibernação no inverno. Corpos que se adequam à translação no espaço.</p>
+        <p>É que, na natureza, o micro e o macro estão intimamente interligados. Por instinto, tartarugas têm um sistema de geolocalização sem par. Dão voltas e voltas ao globo, mas sempre voltam à mesma praia para desovar, conexão com a Terra. Ursos têm um ciclo circanual preciso: seus organismos os convocam aos momentos de engorda no verão e de hibernação no inverno. Corpos que se adequam à translação no espaço.</p>
         <p>Eu e você, meu querido, temos sangue carmesim por conta dos glóbulos vermelhos que carregam ferro para cima e para baixo em nossos corpos. Só temos o elemento químico ferro (Fe) em decorrência de eventos naturais que podemos calcular apenas na escala de bilhões de anos ou do tempo cósmico. A explosão de supernovas compôs quem somos hoje, aqui e agora.</p>
         <p>Você vê aonde eu quero chegar? Íons de sódio (Na⁺), potássio (K⁺) e cálcio (Ca²⁺), em movimento, geram um campo eletromagnético em torno do corpo humano. Isso não é metáfora, isso não é metafísica. Somos muito mais ligados aos grandes ciclos dos astros do que gostaríamos de admitir.</p>
         <p>Contudo, não nos prolonguemos nos prólogos. As suas mãos ainda seguram as minhas? Vamos dar um mergulho. No caso, dois. Nadaremos livremente entre dois mundos, porque as águas que nos banham daqui também nos banham de lá. Esta é a história de uma estrela chamada Carlos. Esta é a história de um menino que encontra um poço.</p>
@@ -247,21 +246,21 @@
         <p>Então, ele olha para cima, como se fizesse um desejo. O garoto só queria que tudo isso passasse. Afinal, mais dia, menos dia, só o que cabe à Terra é girar e seguir girando em seu caminho.</p>
         <p>No plano astral, a diversos anos-luz de distância, Carlos, de igual forma, orbita. Contagem regressiva para completar o seu primeiro ano galático. Você dimensiona o que é isso? O nosso sol, por exemplo, deve ter perfeito apenas umas vinte voltas em torno da Via Láctea, o processo é lento. Cientistas estimam que ele deve completar apenas mais outras vinte voltas antes de morrer, ao expelir camadas de nebulosa planetária.</p>
         <p>Cinco. Assistimos ansiosos ao grande feito. Quatro. Aos poucos, é chegado o momento de Carlos. Três. Cruzamos os dedos, desejando um bom prelúdio. Dois. Estamos perto do ápice. Um. Apenas mais uma rotação e nada mais.</p>
-        <p>Estranha essa vida, não? Ordem e caos que se interpõem um ao outro, outro a um. Eventos banais que nos marcam para sempre em contraposição à potência de eventos cósmicos que passa desapercebida, esvaziando-se no dia a dia. De que adianta essa vida tão complexamente organizada quando tudo que nos resta aparentemente é o vazio espacial, a poeira das estrelas?</p>
+        <p>Estranha essa vida, não? Ordem e caos que se interpõem um ao outro, outro a um. Eventos banais que nos marcam para sempre em contraposição à potência de eventos cósmicos que passam desapercebidos, esvaziando-se no dia a dia. De que adianta essa vida tão complexamente organizada quando tudo que nos resta aparentemente é o vazio espacial, a poeira das estrelas?</p>
         <p>Carlos, então, faz mais uma vez o que lhe é de costume. Gira em torno de si, em torno dos outros, atrai e é atraído, segue o fluxo contínuo dessas forças que o induzem ao movimento. Se pudesse, talvez... suspirasse. Fundo. Daquele tipo de suspiro necessário para reerguer as coragens de continuar a viver quando não há mais nada para mudar: o que nos resta da vida é vivê-la.</p>
         <p>Um mito. O próprio mito de Sísifo. Com a diferença que o nosso astro-rei não apenas deve rolar o rochedo para lá e para cá – movimento ininterrupto expressivo –, como também ele é a própria bola de fogo incandescente. Há aí uma inconcebível consciência de si, coisa que a mente humana não consegue apanhar. Seriam as estrelas apenas menores do que os deuses?</p>
         <p>Maldição infligida pelo Olimpo. Quantas voltas mais uma estrela precisará perfazer, perpetrar, preencher em torno do outro para que a sua angústia finalmente acabe? Após a euforia de um ano novo, o que se inicia na segunda volta?</p>
-        <p>Conforme os dias passam, o menino também cresce. Agora, já é um rapazote. Mas o vazio do poço já não ocupa mais espaço algum, senão imensa vaga no peito do pequenino. Aflita-se, mesmo quando não sabe bem o porquê ser ou não ser, eis a questão. Em especial quando cai a calada da noite.</p>
+        <p>Conforme os dias passam, o menino também cresce. Agora, já é um rapazote. Mas o vazio do poço já não ocupa mais espaço algum, senão imensa vaga no peito do pequenino. Aflita-se, mesmo quando não sabe bem o porquê, ser ou não ser, eis a questão. Em especial quando cai a calada da noite.</p>
         <p>Porque, de fato, a grama sempre amanhecerá molhada, nem que seja por conta do sereno. Todavia, há noites de chuvas mais intensas. Em tempestades impetuosas, sons de trovão, nuvens, relâmpagos. Numa noite dessas, em que não se consegue dormir, o menino crescido decide encarar de novo o seu poço. Ensopado, caminha para o início de seu fim.</p>
         <p>E conforme chega ao local do encontro, sente, trêmulo das pernas, a dúbia sensação. Não há medo da altura propriamente dita, o medo é de cair. Por que a beirada chama tanto a atenção? O menino quer se posicionar em um local seguro, apenas encarar o que há de fato lá dentro. Por que tanto escapismo da Terra para um além celestial?</p>
         <p>Mas, normalmente, somos menos estáveis quando águas escorrem pelos nossos olhos do que quando os pés pisam em terra firme. Chovia muito e o menino nem pôde aproveitar a sensação, aquele frio na barriga. Frente fria, terreno bom para se pisar em falso. O menino crescido tomba, se rala, cai.</p>
         <p>Sorte que ele sabe nadar. Às vezes, grita. Pede socorro. O seu som é sufocado pela natureza, intempérie em questão. Às vezes, exclama por ajuda para dentro. Haveria alguém passando por ali? Tenta escalar, mas é inútil. Percebe que não há como sair. Às vezes, se silencia por completo. Boiar em meio às águas também pode ser uma forma de lutar.</p>
-        <p>Quanto tempo dura uma noite? Insone, noites e dias se completam entre a realidade e a imaginação. Sombras escuras lá dentro dificultam perceber a passagem do tempo. Melhor perceber pela variação das águas: conforme o ensejo se passa, até as águas se drenam, o volume diminui. O menino, em solidão, chega ao fundo do poço diversas vezes pela variação nivelar das águas lá dentro.</p>
-        <p>Destarte, a noite escura comporta muito tempo. Segundos, minutos, horas. Você dimensiona quanto o menino em crescimento se machuca no fundo? Mas a sua essência continua ali, ele continua a explorar. Eventualmente, tentar escalar escava. Expõe em escala pequena um sistema de cavernas que pode ser útil. A noite escura comporta muito tempo. Dias, meses, anos. Subterrâneo, ele pode chegar próximo à sua casa.</p>
+        <p>Quanto tempo dura uma noite? Insone, noites e dias se completam entre a realidade e a imaginação. Sombras escuras lá dentro dificultam perceber a passagem do tempo. Melhor contá-lo pela variação das águas: aos poucos, elas se drenam, o volume diminui. O menino, em solidão, chega ao fundo do poço diversas vezes conforme o nível das águas sobe e desce.</p>
+        <p>Destarte, a noite escura comporta muito tempo. Segundos, minutos, horas. Você dimensiona o quanto o menino em crescimento se machuca no fundo? Mas a sua essência continua ali, ele continua a explorar. Eventualmente, tentar escalar escava. Expõe em escala pequena um sistema de cavernas que pode ser útil. A noite escura comporta muito tempo. Dias, meses, anos. Subterrâneo, ele pode chegar próximo à sua casa.</p>
         <p>Cavouca forte, faz a terra trepidar. Tremelico intenso que faz sua família entender. Onde o menino está? A noite escura nunca é trevas em um lugar só. Cada um, a seu próprio modo, tateia a escuridão. Passos em falso, encontros e desencontros. Em cima da Terra, debaixo do chão. Mesmo em mundos distintos, o menino e sua família fazem uma longa viagem juntos. É como se atravessassem países, como se do Chile à Argentina de distância.</p>
         <p>A noite escura comporta muito tempo. Décadas, séculos, milênios. O tempo cósmico suficiente para o realinhar dos astros, encontrar a justaposição das estrelas. A estrela Carlos, em seus giros, se depara com o absurdo que é viver. O trabalho enfadonho das constantes translações. Haveria sentido nisso tudo? Já não importa mais. Carlos, adulto, faz o giro que lhe cabe. Mesmo que acabe, está tudo bem.</p>
-        <p>É que, por um instante, ele deixou de olhar para o centro de sua volta galática. Existe um fenômeno chamado eco de luz, que é quando o brilho de uma estrela bate numa nuvem de poeira distante e chega atrasado. Como num espelho, Carlos vê a si mesmo no passado. Ele chega no ponto de partida, mas o ponto já não está mais lá, porque a própria galáxia se movimenta também. Ele se movimenta no aqui e no agora e isso lhe apraz.</p>
-        <p>Movimento é colocar a potência em ação. Assim a família e o menino se encontram no poço. Não chove mais na noite escura; contudo, as águas acumuladas dão ao menino propulsão, lençóis freáticos de dentro de si. Uma ajudinha de fora sempre é bem-vinda, sua família também está ali. Irmãs, sobrinhos, sobrinhos-filhos. A vida em movimento em todo ato que se pratique. Natação, lutas. As ciências que se provam sociais. Absolutamente todos os pequenos atos ordinários da vida comum ajudam na subida do poço.</p>
+        <p>É que, por um instante, ele deixou de olhar para o centro de sua volta galática. Existe um fenômeno chamado eco de luz, que é quando o brilho de uma estrela bate numa nuvem de poeira distante e chega atrasado. Como num espelho, Carlos vê a si mesmo no passado. Ele chega ao ponto de partida, mas o ponto já não está mais lá, porque a própria galáxia se movimenta também. Com todo o universo, ele se move no aqui e no agora e isso lhe apraz.</p>
+        <p>Movimento é colocar a potência em ação. Assim, a família e o menino se encontram no poço. Não chove mais na noite escura; contudo, as águas acumuladas dão ao menino propulsão, lençóis freáticos de dentro de si. Uma ajudinha de fora sempre é bem-vinda, sua família também está ali. Irmãs, sobrinhos, sobrinhos-filhos. A vida se movimenta em todo ato que se pratique. Natação, lutas. As ciências que se provam sociais. Absolutamente todos os pequenos atos ordinários da vida comum ajudam na subida do poço.</p>
         <p>Já não há mais nuvens na noite escura. O menino sai do poço invariavelmente olhando para cima. Nas noites em que não há lua é que podemos melhor assistir às estrelas. O menino se lembra de sua avó. A imagem constelada de Nossa Senhora ainda está lá, continua a brilhar no escuro, muito embora agora o rapaz carregue consigo outros significados.</p>
         <p>Ele conheceu as profundezas enraizadas dentro de si. Sim, é preciso se aterrar um pouco. Mas é preciso olhar para cima também. Ver o que brilha além de nós no firmamento. Ao sair do poço, a estrela guia resplandece. Carlos adulto encontra o seu menino interior. Ele emerge de dentro para fora. De certo modo, o menino também sempre foi guiado pelo brilho de Carlos. Eu falei, desde o começo, que era para você reparar na luminosidade.</p>
       </div>
