@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eco de Luz — Artefatos Bidimensionais</title>
+  <meta name="description" content="Eco de Luz: a história de uma estrela chamada Carlos e de um menino que encontra um poço.">
+  <meta property="og:title" content="Eco de Luz">
+  <meta property="og:description" content="A história de uma estrela chamada Carlos e de um menino que encontra um poço.">
+  <meta property="og:image" content="https://bidimensional.com.br/artefato-1/eco-de-luz.jpg">
+  <meta property="og:image:width" content="1191">
+  <meta property="og:image:height" content="1685">
+  <meta property="og:url" content="https://bidimensional.com.br/artefato-1/">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://bidimensional.com.br/artefato-1/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Spectral:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --papel: #ECEEE8;     /* fundo, papel de prova */
+      --folha: #F7F6F1;     /* a folha onde a imagem é impressa */
+      --tinta: #18244A;     /* azul de tinta, texto */
+      --registro: #C2185B;  /* magenta de registro: marcas de corte e o eco do título */
+      --grafite: #5E6579;   /* legendas e epígrafe */
+      --pad: 20px;          /* margem branca da folha */
+    }
+
+    * { box-sizing: border-box; margin: 0; }
+
+    html { background: var(--papel); color: var(--tinta); }
+
+    body {
+      font-family: "Spectral", Georgia, serif;
+      font-size: clamp(1.08rem, 1rem + 0.3vw, 1.22rem);
+      line-height: 1.72;
+      padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 5vw, 4rem) clamp(4rem, 10vw, 8rem);
+    }
+
+    ::selection { background: var(--registro); color: var(--folha); }
+
+    .pagina {
+      width: min(1320px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: clamp(3rem, 6vw, 6rem);
+      align-items: start;
+    }
+
+    /* ---------- Imagem: prova de impressão com marcas de corte ---------- */
+    .coluna-imagem {
+      position: sticky;
+      top: 2.5rem;
+      padding: 40px;   /* espaço para as marcas de corte */
+    }
+
+    .prova {
+      position: relative;
+      /* a imagem nunca passa da altura da tela (proporção da colagem, 1191×1685) */
+      width: min(100%, calc((100svh - 13rem) * 0.7068 + 2 * var(--pad)));
+      margin: 0 auto;
+      padding: var(--pad);
+      background: var(--folha);
+    }
+
+    .prova img {
+      display: block;
+      width: 100%;
+      height: auto;
+      animation: revelar 900ms 250ms ease-out both;
+    }
+
+    .marca {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      animation: revelar 500ms ease-out both;
+    }
+    .marca::before, .marca::after {
+      content: "";
+      position: absolute;
+      background: var(--registro);
+    }
+    .marca::before { width: 100%; height: 1px; }
+    .marca::after  { width: 1px; height: 100%; }
+
+    .marca.se { top: -36px; left: -36px; }
+    .marca.sd { top: -36px; right: -36px; }
+    .marca.ie { bottom: -36px; left: -36px; }
+    .marca.id { bottom: -36px; right: -36px; }
+    .marca.se::before, .marca.sd::before { bottom: 8px; }
+    .marca.ie::before, .marca.id::before { top: 8px; }
+    .marca.se::after,  .marca.ie::after  { right: 8px; }
+    .marca.sd::after,  .marca.id::after  { left: 8px; }
+
+    figcaption {
+      position: absolute;
+      left: 0;
+      bottom: -2.4rem;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.04em;
+      color: var(--grafite);
+    }
+
+    /* ---------- Texto ---------- */
+    .conto { max-width: 36em; }
+
+    .assinatura {
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      color: var(--grafite);
+      margin-bottom: 2.5rem;
+    }
+
+    h1 {
+      font-family: "Syne", "Helvetica Neue", Arial, sans-serif;
+      font-weight: 800;
+      font-size: clamp(3rem, 1.8rem + 5vw, 6.2rem);
+      line-height: 0.95;
+      letter-spacing: -0.035em;
+      /* o eco de luz: o brilho do título chega atrasado, deslocado */
+      text-shadow: 0.07em 0.06em 0 rgba(194, 24, 91, 0.28);
+      margin-bottom: 2.75rem;
+    }
+
+    .epigrafe {
+      margin: 0 0 3.5rem;
+      padding-left: 1.25rem;
+      border-left: 1px solid var(--registro);
+      font-style: italic;
+      font-size: 0.98em;
+      color: var(--grafite);
+      max-width: 30em;
+    }
+    .epigrafe cite {
+      display: block;
+      margin-top: 0.6rem;
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-style: normal;
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+    }
+
+    /* Parágrafos como em livro: recuo na primeira linha, sem espaço entre eles */
+    .texto p {
+      text-indent: 1.6em;
+      hyphens: auto;
+      -webkit-hyphens: auto;
+    }
+    .texto p:first-child { text-indent: 0; }
+
+    /* Falas: abrem com travessão, ganham um respiro em volta de cada bloco de diálogo */
+    .texto p.fala { color: var(--tinta); }
+    .texto p:not(.fala) + p.fala { margin-top: 0.6em; }
+    .texto p.fala + p:not(.fala) { margin-top: 0.6em; }
+
+    .fim {
+      display: block;
+      width: 22px;
+      height: 22px;
+      margin: 3rem 0 0 1.6em;
+      color: var(--registro);
+    }
+
+    a:focus-visible { outline: 2px solid var(--registro); outline-offset: 3px; }
+
+    @keyframes revelar { from { opacity: 0; } to { opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; }
+    }
+
+    /* ---------- Celular e telas estreitas ---------- */
+    @media (max-width: 820px) {
+      .pagina { grid-template-columns: minmax(0, 1fr); gap: 3.5rem; }
+      .coluna-imagem { position: static; padding: 28px 28px 44px; }
+      .prova { width: min(100%, calc(58svh * 0.7068 + 2 * var(--pad))); --pad: 14px; }
+      .marca { width: 18px; height: 18px; }
+      .marca.se, .marca.sd { top: -24px; }
+      .marca.ie, .marca.id { bottom: -24px; }
+      .marca.se, .marca.ie { left: -24px; }
+      .marca.sd, .marca.id { right: -24px; }
+      .marca.se::before, .marca.sd::before { bottom: 5px; }
+      .marca.ie::before, .marca.id::before { top: 5px; }
+      .marca.se::after,  .marca.ie::after  { right: 5px; }
+      .marca.sd::after,  .marca.id::after  { left: 5px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="pagina">
+    <div class="coluna-imagem">
+      <figure class="prova">
+        <span class="marca se" aria-hidden="true"></span>
+        <span class="marca sd" aria-hidden="true"></span>
+        <span class="marca ie" aria-hidden="true"></span>
+        <span class="marca id" aria-hidden="true"></span>
+        <img src="eco-de-luz.jpg" width="1191" height="1685"
+             alt="Colagem: um homem sentado na terra, abraçando os joelhos, olha para cima ao lado de um poço pintado em cores pastel e de um cachorro deitado. Ao fundo, um olho feito de galáxia, um céu estrelado com um astronauta, uma moeda de um peso argentino, um busto clássico e algas e peixes bordados em ponto-cruz.">
+        <figcaption>artefato 1 — eco de luz</figcaption>
+      </figure>
+    </div>
+
+    <main class="conto">
+      <p class="assinatura">artefatos bidimensionais</p>
+
+      <h1>Eco de Luz</h1>
+
+      <blockquote class="epigrafe">
+        <p>“A perspicácia e a tenacidade são espectadores privilegiados para o jogo inumano em que o absurdo, a esperança e a morte se alternam nos seus lances.”</p>
+        <cite>— Albert Camus</cite>
+      </blockquote>
+
+      <div class="texto">
+        <p>Respire fundo! Isso mesmo, lentamente inspire... e expire devagar também. Segure a minha mão, isto é uma questão de ambientação. Observe ao seu redor. Ouça os sons, sinta os cheiros, deixe aos poucos a sinestesia te abraçar também. Repare principalmente a luminosidade.</p>
+        <p>Estamos aqui. Este mundo esquisitamente é real. Contra todas as chances, a vida acontece. O fino filete probabilístico das diversas variáveis se encaixou perfeitamente como chave e fechadura. Ao ponto de estarmos aqui, eu podendo te ouvir primeiro, você a escutar minhas prosas depois.</p>
+        <p>Veja bem, as duas histórias que estou prestes a te contar, na verdade, são uma só. Dilaceradas no fecho narrativo, cada uma segue o seu rumo, o seu prumo, o seu caminho. Independentes, têm seus arcos próprios. Não me tire por místico precipitadamente ou coisa do tipo, cada história que se conta segue sua vida própria. Mas que as duas compartilham o mesmo objeto, você há de convir que ninguém poderá negar.</p>
+        <p>É que, na natureza, o micro e o macro estão intimamente interligados. Por instinto, tartarugas têm um sistema de geolocalização sem par. Dão voltas e voltas ao globo, mas sempre voltam à mesma praia para desovar, conexão com a Terra. Ursos têm um ciclo circanual preciso: seus organismos os convocam aos momentos de engorda no verão e de hibernação no inverno. Corpos que se adequam à translação no espaço.</p>
+        <p>Eu e você, meu querido, temos sangue carmesim por conta dos glóbulos vermelhos que carregam ferro para cima e para baixo em nossos corpos. Só temos o elemento químico ferro (Fe) em decorrência de eventos naturais que podemos calcular apenas na escala de bilhões de anos ou do tempo cósmico. A explosão de supernovas compôs quem somos hoje, aqui e agora.</p>
+        <p>Você vê aonde eu quero chegar? Íons de sódio (Na⁺), potássio (K⁺) e cálcio (Ca²⁺), em movimento, geram um campo eletromagnético em torno do corpo humano. Isso não é metáfora, isso não é metafísica. Somos muito mais ligados aos grandes ciclos dos astros do que gostaríamos de admitir.</p>
+        <p>Contudo, não nos prolonguemos nos prólogos. As suas mãos ainda seguram as minhas? Vamos dar um mergulho. No caso, dois. Nadaremos livremente entre dois mundos, porque as águas que nos banham daqui também nos banham de lá. Esta é a história de uma estrela chamada Carlos. Esta é a história de um menino que encontra um poço.</p>
+        <p>Já notou como os trajes de mergulhadores têm lá suas semelhanças com os de astronautas? Evidente, a necessidade de oxigênio (O₂). No primeiro mergulho, será necessário passar por um processo de descompressurização. Somos, muitas vezes, demasiadamente antropocentristas. Não conseguimos conceber como são outras formas de vida, de estar, de ser.</p>
+        <p class="fala">– Você não precisa ter medo de um leão. Pode ficar bem pertinho dele, que nunca te fará mal algum. Mas fique atento quando estiver próximo às galinhas, elas vão querer te comer – te advertiria a minhoca.</p>
+        <p>Pois ultrapassemos esse buraco de minhoca, a dobra no tempo-espaço que nos permite enxergar além. Abandonadas as compressões meramente humanas, será que conseguimos compreender as estrelas como elas realmente são? Poderemos vê-las, ao seu próprio modo de ser, com suas alegrias e medos? Com suas angústias e desejos? Poderemos enxergar Carlos?</p>
+        <p>Na Terra, um menino olha para cima à noite. É o filho caçula de uma família, com três irmãs. Como é de se imaginar para uma criança de seu tamanho, é repleto de energia. Corre de um lado para outro, tudo o que ele quer é brincar. Explorar. Estamos de frente a um pequeno explorador. Não por outra razão, seus pais se preocupam, dá trabalho demais esse menino da peste.</p>
+        <p>Sua avó, contudo, não. Ela abraça o menino, sabe que a vida é bem assim. Que às vezes precisa mesmo se perder para se encontrar. Deitados na rede sob a imensidão dos céus, o menino começa a se aninhar. É curioso, ele. Por isso, pergunta de tudo um pouco:</p>
+        <p class="fala">– O que você está vendo lá em cima, vovó?</p>
+        <p class="fala">– As constelações são como nuvens. Você tem que tentar agrupar as estrelinhas para enxergar o que elas vão formar. Olhe ali, eu consigo ver Nossa Senhora a brilhar no escuro do firmamento. Ela quer ajudar a todo mundo.</p>
+        <p>O menino a encara de soslaio. Mesmo caindo de sono, quer entender, quer porque quer participar.</p>
+        <p class="fala">– Oras! Mas quem ajuda todo mundo não ajuda ninguém! E outra coisa que eu nunca entendi, se toda alma vai para o céu depois que morre, o que vai sobrar aqui nesta Terra depois?</p>
+        <p>A avó não se incomoda. Apenas ri da geniosidade do pequenino:</p>
+        <p class="fala">– Você faz perguntas difíceis demais para uma criança do seu tamanho. O que vai sobrar dessa Terra, eu não sei. Só sei que, ó, está vendo aquela estrela brilhante bem ali? Não importa o que você vá fuçar nesse mundão bravo, você sempre terá uma estrela guia.</p>
+        <p>Distante dali, contemplamos Carlos em todo seu esplendor. Já não é mais uma protoestrela em fase de contração gravitacional. Não é formado mais apenas por um casulo denso de gás e poeira. Pelo contrário, já se vê uma estrela estável com núcleo potente e fusão nuclear de hidrogênio (H) em hélio (He).</p>
+        <p>E, assim, com sua sabedoria milenar, performa rotação, translação e toda sorte de deslocamento orbital. Um dentre vários astros, em um universo que segue em constante expansão. E, assim, é o movimento, a natureza de tudo quanto existe. Seja de seres animados ou não.</p>
+        <p>Um gás quer sempre ocupar todo o espaço de um recipiente. O universo deseja dilatar o próprio tecido do espaço-tempo em todas as direções. Carlos, em sua jovialidade de estrela adulta, sonha em dar uma volta completa em relação ao centro de sua galáxia – o maior giro conhecido de uma estrela.</p>
+        <p>Em seu devaneio estelar, será o melhor dia de sua vida.</p>
+        <p>Porque, de fato, há fenômenos que impactam as nossas vidas para sempre. Como o dia em que o menino está explorando o campo. Nos arredores de sua casa, ele encontra um poço, que coisa banal. O que poderia haver de marcante nesse encontro? Ele se aproxima, explorador que é.</p>
+        <p>Aos poucos, seu coração começa a palpitar. O poço é fundo. A Terra chama. Parece um vórtex que, ao mesmo tempo, o assusta e o atrai. Timidamente, ele se aproxima. O tempo já não segue sua linearidade, tudo se delonga como um universo em expansão.</p>
+        <p>Passo após passo, ele se aproxima. A dualidade da nova sensação instiga o coração do garoto. Ele até que mantém uma distância segura do poço. O menino já se sente grandinho, ele já tem mais de oito anos, os seus pais já não moram mais na mesma casa. E se eu cair lá dentro? Não haveria ninguém por perto. Ninguém que pudesse resgatá-lo.</p>
+        <p>A certa altura do campeonato, o coração já está batendo na boca. Pobrezinho, ele não tem nome para isso. Imagina que o poço não tem fim. Só mais um passo, ele pensa. Parece que ali, perto daquele buraco, a Terra exerce mais gravemente toda a sua gravidade, força de atração. Mesmo assim, o menino hesita. Incrédulo, ele descobre sozinho a vertigem.</p>
+        <p>Ao voltar para casa, como ele poderia compartilhar da experiência? Contar o quê, se nada aconteceu? Extrovertido que é, o menino não imagina que seria esquisito expor a experiência quotidianamente tão profunda. Ele ensaia uma conversa ou outra. Eventualmente, cria coragem e compartilha com um grupo de seus colegas. Mas o pior se sucede:</p>
+        <p class="fala">– Olha, ele acha que encontrou um poço sem fundo! – outro menino exclama.</p>
+        <p class="fala">– Agora o explorador acha que vai alcançar o centro do planeta! – e todos caem na gargalhada.</p>
+        <p>Você já sentiu tamanha frustração assim? Uma experiência de dentro de si – tão íntima, tão grande – que não consegue ser compreendida pelos demais? O menino segura o choro, mas já é tarde. Sua vulnerabilidade está exposta. Algo dentro dele mudou e, bizarro, todos em volta dele percebem. Contudo, o menino não sabe o que é.</p>
+        <p>Então, ele olha para cima, como se fizesse um desejo. O garoto só queria que tudo isso passasse. Afinal, mais dia, menos dia, só o que cabe à Terra é girar e seguir girando em seu caminho.</p>
+        <p>No plano astral, a diversos anos-luz de distância, Carlos, de igual forma, orbita. Contagem regressiva para completar o seu primeiro ano galático. Você dimensiona o que é isso? O nosso sol, por exemplo, deve ter perfeito apenas umas vinte voltas em torno da Via Láctea, o processo é lento. Cientistas estimam que ele deve completar apenas mais outras vinte voltas antes de morrer, ao expelir camadas de nebulosa planetária.</p>
+        <p>Cinco. Assistimos ansiosos ao grande feito. Quatro. Aos poucos, é chegado o momento de Carlos. Três. Cruzamos os dedos, desejando um bom prelúdio. Dois. Estamos perto do ápice. Um. Apenas mais uma rotação e nada mais.</p>
+        <p>Estranha essa vida, não? Ordem e caos que se interpõem um ao outro, outro a um. Eventos banais que nos marcam para sempre em contraposição à potência de eventos cósmicos que passam desapercebidos, esvaziando-se no dia a dia. De que adianta essa vida tão complexamente organizada quando tudo que nos resta aparentemente é o vazio espacial, a poeira das estrelas?</p>
+        <p>Carlos, então, faz mais uma vez o que lhe é de costume. Gira em torno de si, em torno dos outros, atrai e é atraído, segue o fluxo contínuo dessas forças que o induzem ao movimento. Se pudesse, talvez... suspirasse. Fundo. Daquele tipo de suspiro necessário para reerguer as coragens de continuar a viver quando não há mais nada para mudar: o que nos resta da vida é vivê-la.</p>
+        <p>Um mito. O próprio mito de Sísifo. Com a diferença que o nosso astro-rei não apenas deve rolar o rochedo para lá e para cá – movimento ininterrupto expressivo –, como também ele é a própria bola de fogo incandescente. Há aí uma inconcebível consciência de si, coisa que a mente humana não consegue apanhar. Seriam as estrelas apenas menores do que os deuses?</p>
+        <p>Maldição infligida pelo Olimpo. Quantas voltas mais uma estrela precisará perfazer, perpetrar, preencher em torno do outro para que a sua angústia finalmente acabe? Após a euforia de um ano novo, o que se inicia na segunda volta?</p>
+        <p>Conforme os dias passam, o menino também cresce. Agora, já é um rapazote. Mas o vazio do poço já não ocupa mais espaço algum, senão imensa vaga no peito do pequenino. Aflita-se, mesmo quando não sabe bem o porquê, ser ou não ser, eis a questão. Em especial quando cai a calada da noite.</p>
+        <p>Porque, de fato, a grama sempre amanhecerá molhada, nem que seja por conta do sereno. Todavia, há noites de chuvas mais intensas. Em tempestades impetuosas, sons de trovão, nuvens, relâmpagos. Numa noite dessas, em que não se consegue dormir, o menino crescido decide encarar de novo o seu poço. Ensopado, caminha para o início de seu fim.</p>
+        <p>E conforme chega ao local do encontro, sente, trêmulo das pernas, a dúbia sensação. Não há medo da altura propriamente dita, o medo é de cair. Por que a beirada chama tanto a atenção? O menino quer se posicionar em um local seguro, apenas encarar o que há de fato lá dentro. Por que tanto escapismo da Terra para um além celestial?</p>
+        <p>Mas, normalmente, somos menos estáveis quando águas escorrem pelos nossos olhos do que quando os pés pisam em terra firme. Chovia muito e o menino nem pôde aproveitar a sensação, aquele frio na barriga. Frente fria, terreno bom para se pisar em falso. O menino crescido tomba, se rala, cai.</p>
+        <p>Sorte que ele sabe nadar. Às vezes, grita. Pede socorro. O seu som é sufocado pela natureza, intempérie em questão. Às vezes, exclama por ajuda para dentro. Haveria alguém passando por ali? Tenta escalar, mas é inútil. Percebe que não há como sair. Às vezes, se silencia por completo. Boiar em meio às águas também pode ser uma forma de lutar.</p>
+        <p>Quanto tempo dura uma noite? Insone, noites e dias se completam entre a realidade e a imaginação. Sombras escuras lá dentro dificultam perceber a passagem do tempo. Melhor contá-lo pela variação das águas: aos poucos, elas se drenam, o volume diminui. O menino, em solidão, chega ao fundo do poço diversas vezes conforme o nível das águas sobe e desce.</p>
+        <p>Destarte, a noite escura comporta muito tempo. Segundos, minutos, horas. Você dimensiona o quanto o menino em crescimento se machuca no fundo? Mas a sua essência continua ali, ele continua a explorar. Eventualmente, tentar escalar escava. Expõe em escala pequena um sistema de cavernas que pode ser útil. A noite escura comporta muito tempo. Dias, meses, anos. Subterrâneo, ele pode chegar próximo à sua casa.</p>
+        <p>Cavouca forte, faz a terra trepidar. Tremelico intenso que faz sua família entender. Onde o menino está? A noite escura nunca é trevas em um lugar só. Cada um, a seu próprio modo, tateia a escuridão. Passos em falso, encontros e desencontros. Em cima da Terra, debaixo do chão. Mesmo em mundos distintos, o menino e sua família fazem uma longa viagem juntos. É como se atravessassem países, como se do Chile à Argentina de distância.</p>
+        <p>A noite escura comporta muito tempo. Décadas, séculos, milênios. O tempo cósmico suficiente para o realinhar dos astros, encontrar a justaposição das estrelas. A estrela Carlos, em seus giros, se depara com o absurdo que é viver. O trabalho enfadonho das constantes translações. Haveria sentido nisso tudo? Já não importa mais. Carlos, adulto, faz o giro que lhe cabe. Mesmo que acabe, está tudo bem.</p>
+        <p>É que, por um instante, ele deixou de olhar para o centro de sua volta galática. Existe um fenômeno chamado eco de luz, que é quando o brilho de uma estrela bate numa nuvem de poeira distante e chega atrasado. Como num espelho, Carlos vê a si mesmo no passado. Ele chega ao ponto de partida, mas o ponto já não está mais lá, porque a própria galáxia se movimenta também. Com todo o universo, ele se move no aqui e no agora e isso lhe apraz.</p>
+        <p>Movimento é colocar a potência em ação. Assim, a família e o menino se encontram no poço. Não chove mais na noite escura; contudo, as águas acumuladas dão ao menino propulsão, lençóis freáticos de dentro de si. Uma ajudinha de fora sempre é bem-vinda, sua família também está ali. Irmãs, sobrinhos, sobrinhos-filhos. A vida se movimenta em todo ato que se pratique. Natação, lutas. As ciências que se provam sociais. Absolutamente todos os pequenos atos ordinários da vida comum ajudam na subida do poço.</p>
+        <p>Já não há mais nuvens na noite escura. O menino sai do poço invariavelmente olhando para cima. Nas noites em que não há lua é que podemos melhor assistir às estrelas. O menino se lembra de sua avó. A imagem constelada de Nossa Senhora ainda está lá, continua a brilhar no escuro, muito embora agora o rapaz carregue consigo outros significados.</p>
+        <p>Ele conheceu as profundezas enraizadas dentro de si. Sim, é preciso se aterrar um pouco. Mas é preciso olhar para cima também. Ver o que brilha além de nós no firmamento. Ao sair do poço, a estrela guia resplandece. Carlos adulto encontra o seu menino interior. Ele emerge de dentro para fora. De certo modo, o menino também sempre foi guiado pelo brilho de Carlos. Eu falei, desde o começo, que era para você reparar na luminosidade.</p>
+      </div>
+
+      <svg class="fim" viewBox="0 0 30 30" role="img" aria-label="Fim">
+        <circle cx="15" cy="15" r="8" fill="none" stroke="currentColor" stroke-width="1"/>
+        <path d="M15 0v30M0 15h30" stroke="currentColor" stroke-width="1"/>
+      </svg>
+    </main>
+  </div>
+</body>
+</html>
