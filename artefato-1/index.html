@@ -15,7 +15,7 @@
   <link rel="canonical" href="https://bidimensional.com.br/artefato-1/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Spectral:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Marcellus+SC&display=swap" rel="stylesheet">
   <style>
     :root {
       --papel: #ECEEE8;     /* fundo, papel de prova */
@@ -31,7 +31,8 @@
     html { background: var(--papel); color: var(--tinta); }
 
     body {
-      font-family: "Spectral", Georgia, serif;
+      font-family: "Marcellus", Georgia, serif;
+      font-synthesis: none;  /* a Marcellus não tem itálico nem negrito: nada de versões falsas */
       font-size: clamp(1.08rem, 1rem + 0.3vw, 1.22rem);
       line-height: 1.72;
       padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 5vw, 4rem) clamp(4rem, 10vw, 8rem);
@@ -98,9 +99,9 @@
       position: absolute;
       left: 0;
       bottom: -2.4rem;
-      font-family: "IBM Plex Mono", ui-monospace, monospace;
-      font-size: 0.7rem;
-      letter-spacing: 0.04em;
+      font-family: "Marcellus SC", "Marcellus", Georgia, serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
       color: var(--grafite);
     }
 
@@ -108,19 +109,19 @@
     .conto { max-width: 36em; }
 
     .assinatura {
-      font-family: "IBM Plex Mono", ui-monospace, monospace;
-      font-size: 0.72rem;
-      letter-spacing: 0.06em;
+      font-family: "Marcellus SC", "Marcellus", Georgia, serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
       color: var(--grafite);
       margin-bottom: 2.5rem;
     }
 
     h1 {
-      font-family: "Syne", "Helvetica Neue", Arial, sans-serif;
-      font-weight: 800;
-      font-size: clamp(3rem, 1.8rem + 5vw, 6.2rem);
-      line-height: 0.95;
-      letter-spacing: -0.035em;
+      font-family: "Marcellus SC", "Marcellus", Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(3rem, 1.8rem + 5vw, 6rem);
+      line-height: 1;
+      letter-spacing: 0.01em;
       /* o eco de luz: o brilho do título chega atrasado, deslocado */
       text-shadow: 0.07em 0.06em 0 rgba(194, 24, 91, 0.28);
       margin-bottom: 2.75rem;
@@ -128,9 +129,6 @@
 
     .epigrafe {
       margin: 0 0 3.5rem;
-      padding-left: 1.25rem;
-      border-left: 1px solid var(--registro);
-      font-style: italic;
       font-size: 0.98em;
       color: var(--grafite);
       max-width: 30em;
@@ -138,10 +136,10 @@
     .epigrafe cite {
       display: block;
       margin-top: 0.6rem;
-      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-family: "Marcellus SC", "Marcellus", Georgia, serif;
       font-style: normal;
-      font-size: 0.72rem;
-      letter-spacing: 0.06em;
+      font-size: 0.85rem;
+      letter-spacing: 0.1em;
     }
 
     /* Parágrafos como em livro: recuo na primeira linha, sem espaço entre eles */
